@@ -1,0 +1,25 @@
+package com.programacionIV.api_clinica_backend;
+import com.programacionIV.api_clinica_backend.controller.PacienteController;
+import com.programacionIV.api_clinica_backend.dto.PacienteRequestDTO;
+import com.programacionIV.api_clinica_backend.dto.PacienteResponseDTO;
+import com.programacionIV.api_clinica_backend.service.PacienteService;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
+import static org.mockito.Mockito.*;
+public class PacienteControllerTest {
+    @Test
+    void crearPaciente_deberiaRetornarPaciente() {
+        PacienteService service = mock(PacienteService.class);
+        PacienteController controller = new PacienteController(service);
+
+        PacienteRequestDTO dto = new PacienteRequestDTO("Dante","GG","12345678","dante@mail.com","123456789");
+        PacienteResponseDTO responseDTO = new PacienteResponseDTO(1L,"Dante","GG","12345678","dante@mail.com","123456789");
+
+        when(service.crearPaciente(dto)).thenReturn(responseDTO);
+
+        var response = controller.crearPaciente(dto);
+
+        assertEquals("Dante", response.getNombre());
+        assertNotNull(response.getId());
+    }
+}

@@ -1,0 +1,15 @@
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\ApiClinicaBackendApplication.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\controller\EspecialidadController.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\dto\EspecialidadRequestDTO.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\dto\EspecialidadResponseDTO.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\entity\Especialidad.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\entity\Medico.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\entity\Paciente.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\entity\Turno.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\entity\Usuario.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\repository\EspecialidadRepository.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\repository\MedicoRepository.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\repository\PacienteRepository.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\repository\TurnoRepository.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\repository\UsuarioRepository.java
+C:\Users\DANTE01\Desktop\api-clinica-backend\src\main\java\com\programacionIV\api_clinica_backend\service\EspecialidadService.java
